@@ -1,8 +1,8 @@
-## Vex
+# Vex
 
 
 
-# Pros
+### Pros
 
 -Can phaze through blocks like the Phantom
 
@@ -14,17 +14,17 @@
 
 -One block tall
 
-# Cons
+### Cons
 
 -Only has 3 hearts
 
 
 
-## Bat
+# Bat
 
  
 
-# Pros
+### Pros
 
 -Can fly when not exposed to the sun
 
@@ -32,7 +32,7 @@
 
  
 
-# Cons
+### Cons
 
 -3 hearts of health
 
@@ -40,11 +40,11 @@
 
  
 
-## Warden
+# Warden
 
  
 
-# Pros
+### Pros
 
 -Sees every mob as if it has glowing
 
@@ -52,7 +52,7 @@
 
  
 
-# Cons
+### Cons
 
 -2.5 blocks tall
 
@@ -60,11 +60,11 @@
 
  
 
-## Axolotl
+# Axolotl
 
  
 
-# Pros
+### Pros
 
 -Can regenerate health at will
 
@@ -76,7 +76,7 @@
 
  
 
-# Cons
+### Cons
 
 -Cannot breathe on land
 
@@ -84,11 +84,11 @@
 
  
 
-## Husk
+# Husk
 
  
 
-# Pros
+### Pros
 
 -Attacks inflict poison
 
@@ -98,7 +98,7 @@
 
  
 
-# Cons
+### Cons
 
 -50% size
 
@@ -106,11 +106,11 @@
 
  
 
-## Brute
+# Brute
 
  
 
-# Pros
+### Pros
 
 -Axes do +2 damage
 
@@ -122,7 +122,7 @@
 
  
 
-# Cons
+### Cons
 
 -Slightly slower movement speed
 
@@ -132,11 +132,11 @@
 
  
 
-## Gnome
+# Gnome
 
  
 
-# Pros
+### Pros
 
 -Breaks blocks faster
 
@@ -148,7 +148,7 @@
 
  
 
-# Cons
+### Cons
 
 -50% size
 
@@ -156,11 +156,11 @@
 
  
 
-## Skeleton
+# Skeleton
 
  
 
-# Pros
+### Pros
 
 -Can shoot an arrow at any time (Primary Ability)
 
@@ -170,17 +170,17 @@
 
  
 
-# Cons
+### Cons
 
 -Burns in daylight
 
  
 
-## Stoneling
+# Stoneling
 
  
 
-# Pros
+### Pros
 
 -Can see in the dark
 
@@ -194,7 +194,7 @@
 
  
 
-# Cons
+### Cons
 
 -Burn in daylight
 
